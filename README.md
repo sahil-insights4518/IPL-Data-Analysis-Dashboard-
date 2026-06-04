@@ -1,2 +1,3 @@
 # IPL-Data-Analysis-Dashboard-
-Developed an interactive Power BI dashboard to analyze IPL data, including team performance, player statistics, and match outcomes.
+The IPL Dashboard is a data analytics and visualization project designed to explore and analyze Indian Premier League (IPL) data. This dashboard provides meaningful insights into team performance, player statistics, and match outcomes through interactive and visually appealing charts.
+The project focuses on transforming raw cricket data into actionable insights by analyzing various aspects such as match results, player contributions, seasonal trends, and venue performance. It enables users to easily understand patterns like top-performing teams, highest run scorers, best bowlers, and win distributions across seasons.
